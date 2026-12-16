@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "my-app",
+    "slug": "my-app",
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usePrecompiledHeaders": true
+          },
+          "ios": {
+            "ccacheEnabled": true
+          }
+        }
+      ]
+    ]
+  }
+}
